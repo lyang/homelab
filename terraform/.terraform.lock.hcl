@@ -126,24 +126,24 @@ provider "registry.terraform.io/siderolabs/talos" {
 }
 
 provider "registry.terraform.io/vatesfr/xenorchestra" {
-  version     = "0.41.2"
-  constraints = "0.41.2"
+  version     = "0.42.0"
+  constraints = "0.42.0"
   hashes = [
-    "h1:DKyfACtMKZPdQhOEUwQ7jpDAzAJeiBXiRGAjJMqJkT8=",
-    "h1:L6x8P57/8hnGRbWVHl+r14ynfyuUq0ZBl9saQXtYQ3E=",
-    "h1:YsIqKzhXSP3PIGdmOId5MA+X/IqLq/BO2bljFIa/5Ps=",
-    "h1:ZipXuCFiGvJWxWStOM1F1R8dQX5VJ00Z27GRbV0K1qM=",
-    "h1:bhQoO7Etcuv+GaWlR2Y3nAUDNSVbGb9U0BXmKQyUXDQ=",
-    "h1:lVbabyXuZIoafCFnsGXC4UWQ2/CuPARZ9Uuv4Sq2WWs=",
-    "h1:nUY8K9FO22IiZ5p7W36LbDJkfRKgsZvnQ+vyVHwtYmE=",
-    "h1:ndwxTlh9aRK2ErVSFIgo0BNROReBOGYU+DwzXhrDeUI=",
-    "zh:1356114b6057ea14ad78f946af750b8cd722e18e5cd27f153a13785234278f28",
-    "zh:3367daf32e7a631a89b1874519fa4cfc7ab89c0c0eb3d9b80ae9527573f4dc4c",
-    "zh:6f9b4e4e731e773a3fc3a0e611c780bd5a0a06a766d8da6be6853f386c3542a3",
-    "zh:74efb8409c6ad59ef15d97d0e7ba1f6dbb048f90807700d5026955d0e07bddf7",
-    "zh:a87926da3d278b3c6c9e3d0edfad8f95a43c2cf78a87424d20c49bc149a1d394",
-    "zh:b6d7251d433cb8aafbbdf056eb541e752fdc9ddeadb8188c119065915a2c454f",
-    "zh:c45792dccc6f28e23d0edf8777fb7057b48232366c7e4b9299e472116c29d2d7",
-    "zh:d7a4202bebb5f9a91b005e9d2b0c5b92dd72fe459e4216e943ca82a4d79addb0",
+    "h1:LRVODDn0Kc2j7rh/UjWTNC5Kts/JtJOeLco+gLSaJWU=",
+    "h1:MhhuJ4eqQOWXoeNWQA2WeuUPFRBJp7EvISpItYIjoX4=",
+    "h1:argX2CFqXWg59EvocY84yDdS71ZGb+YNFD4g6XL/sXs=",
+    "h1:bYNZ9y3pxnUb55Zj9P1Qoyg+fAZ2Bw8BcRIv5Oqj8Ps=",
+    "h1:cx1o8z4+00wJpTXH7or4MgjMimO/F3M6Gx/6Op2mPic=",
+    "h1:oi53GZHU6z6NVj+8czPqdM8Vo3jlAXCkSbYbNPiCbWA=",
+    "h1:pz4epLfrkcRlyftggr9qqYlsD7VDHJ/+AWTz0YT/YSc=",
+    "h1:tQtiTnQm6naPfUlKHx9CDfufkqqhFIwWDWNNRMWCUg4=",
+    "zh:18ecd5b36ffc6f00ebdc699b419356417bd2a9eea51ca1d5b19538bd0a979be3",
+    "zh:346df30adabd0e69161d7a698b6b6e89a59c3630c80ae29efc3dca6c95660414",
+    "zh:7ecc0204ab9a6637931b4f51b7adcc6c228eee6372c8b87e6d4af81adca79fd7",
+    "zh:95f120f1fff5075194fb2d2caa2f1423934cf6484d5b7043acfd21ca3ec497c6",
+    "zh:9fb50975bf3ffb6a4fb5fba7f24d374f2060c857ddbf64989ec7d71866072ffc",
+    "zh:bd25dbcc858d586b540b762e0cb62ab0e95c9445a4a18e3a136172997eebeed7",
+    "zh:e0337e4937a2f8669df856be6d6e8ad2644d9d2d2d032194e45e6663e8a86efd",
+    "zh:e4b44fceef118a933d49fb4d351978ef1290358c029fd77692763b6c1e9cc310",
   ]
 }
